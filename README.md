@@ -100,7 +100,7 @@ Pratikte bu, sitede erişilebilir bir **Aydınlatma Metni / Gizlilik Politikası
 | Tür | Rıza gerekir mi? |
 |---|---|
 | **Zorunlu / teknik çerezler** (oturum, sepet, güvenlik) | Hayır — hizmetin çalışması için zorunlu. |
-| **Analitik / performans çerezleri** | Evet (kişiyi tanımlıyorsa). |
+| **Analitik / performans çerezleri** | Yalnızca sitenin kendi trafiğini ölçen birinci taraf çerezler rıza gerektirmeyebilir (Kurum Rehberi, Temmuz 2025); üçüncü tarafla paylaşılan ya da profil çıkaran araçlarda evet. |
 | **Pazarlama / hedefleme çerezleri** | Evet — açık rıza şart. |
 
 ### Doğru çerez banner'ı
@@ -111,6 +111,8 @@ Pratikte bu, sitede erişilebilir bir **Aydınlatma Metni / Gizlilik Politikası
 - Seçim **kaydedilmeli** ve tekrar tekrar sorulmamalı.
 
 Sadece "Bu site çerez kullanır [Tamam]" diyen bilgilendirme banner'ı tek başına yeterli değildir; gerçek bir tercih mekanizması gerekir.
+
+Ayrıntılı anlatım: [Çerez bildirimi: 12 hata ve doğrusu](docs/cerez-bildirimi-12-hata.md).
 
 ---
 
@@ -266,6 +268,7 @@ Bir web projesini teslim etmeden önce:
 
 Rehberi tamamlayan, tek konuya odaklanan yazılar:
 
+- [Çerez bildirimi: site sahipleri için 12 hata ve doğrusu](docs/cerez-bildirimi-12-hata.md)
 - [Web formlarında KVKK: sık yapılan 12 hata ve doğrusu](docs/web-formlarinda-kvkk-12-hata.md)
 - [Site yöneticileri için parola ve iki adımlı doğrulama: pratik rehber](docs/parola-ve-iki-adimli-dogrulama.md)
 
@@ -278,3 +281,5 @@ Bu rehber MIT lisansı altında dağıtılır. Eğitim amaçlıdır; hukuki dan�
 ## Katkı
 
 Mevzuat güncellendikçe içerik de güncellenmelidir. Düzeltme ve eklemeler için issue açabilir, sorularınızı **Discussions** bölümünde sorabilirsiniz.
+
+Son güncelleme: 2026-12-08
