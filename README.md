@@ -122,9 +122,11 @@ KVKK madde 11, kişiye şu hakları verir: verisinin işlenip işlenmediğini ö
 
 ### Geliştiricinin sağlaması gerekenler
 
-- Bir **başvuru kanalı** (KEP, noter, sistemde kayıtlı e-posta veya ıslak imzalı başvuru).
+- Bir **başvuru kanalı** (yazılı başvuru, KEP, güvenli elektronik imza, mobil imza, sistemde kayıtlı e-posta ya da başvuru için geliştirilmiş uygulama).
 - Başvuruları **en geç 30 gün** içinde yanıtlama altyapısı.
 - Bir kişinin tüm verisini **bulup raporlayabilme** yeteneği. Veri birden çok tabloya/sisteme dağıldıysa, bunları kişi bazında toplayabilmek önemlidir — bu, mimaride baştan düşünülmesi gereken bir şeydir.
+
+Ayrıntılı anlatım: [KVKK başvurusu geldi: cevaplarken yapılan 12 hata](docs/kvkk-basvurusuna-cevap-12-hata.md).
 
 ---
 
@@ -268,6 +270,7 @@ Bir web projesini teslim etmeden önce:
 
 Rehberi tamamlayan, tek konuya odaklanan yazılar:
 
+- [KVKK başvurusu geldi: cevaplarken yapılan 12 hata](docs/kvkk-basvurusuna-cevap-12-hata.md)
 - [Çerez bildirimi: site sahipleri için 12 hata ve doğrusu](docs/cerez-bildirimi-12-hata.md)
 - [Web formlarında KVKK: sık yapılan 12 hata ve doğrusu](docs/web-formlarinda-kvkk-12-hata.md)
 - [Site yöneticileri için parola ve iki adımlı doğrulama: pratik rehber](docs/parola-ve-iki-adimli-dogrulama.md)
@@ -282,4 +285,4 @@ Bu rehber MIT lisansı altında dağıtılır. Eğitim amaçlıdır; hukuki dan�
 
 Mevzuat güncellendikçe içerik de güncellenmelidir. Düzeltme ve eklemeler için issue açabilir, sorularınızı **Discussions** bölümünde sorabilirsiniz.
 
-Son güncelleme: 2026-12-08
+Son güncelleme: 2026-12-30
